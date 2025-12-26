@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "nom": "Jean Dupont",
+    "ville": "Paris"
+  },
+  {
+    "id": 2,
+    "nom": "Marie Martin",
+    "ville": "Lyon"
+  },
+  {
+    "id": 3,
+    "nom": "Pierre Bernard",
+    "ville": "Marseille"
+  },
+  {
+    "id": 4,
+    "nom": "Sophie Dubois",
+    "ville": "Toulouse"
+  },
+  {
+    "id": 5,
+    "nom": "Luc Moreau",
+    "ville": "Nice"
+  }
+]
+

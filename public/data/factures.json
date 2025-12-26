@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "id_client": 1,
+    "date": "2024-01-15",
+    "prix": 1250.50,
+    "etat": "payée"
+  },
+  {
+    "id": 2,
+    "id_client": 1,
+    "date": "2024-02-20",
+    "prix": 850.00,
+    "etat": "en attente"
+  },
+  {
+    "id": 3,
+    "id_client": 2,
+    "date": "2024-01-10",
+    "prix": 2100.75,
+    "etat": "payée"
+  },
+  {
+    "id": 4,
+    "id_client": 3,
+    "date": "2024-03-05",
+    "prix": 450.25,
+    "etat": "annulée"
+  },
+  {
+    "id": 5,
+    "id_client": 2,
+    "date": "2024-02-28",
+    "prix": 1750.00,
+    "etat": "en attente"
+  },
+  {
+    "id": 6,
+    "id_client": 4,
+    "date": "2024-03-12",
+    "prix": 3200.00,
+    "etat": "payée"
+  },
+  {
+    "id": 7,
+    "id_client": 5,
+    "date": "2024-01-25",
+    "prix": 980.50,
+    "etat": "payée"
+  }
+]
+
